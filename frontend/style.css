@@ -1,0 +1,126 @@
+/* Estilos gerais */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e9ecef; /* Fundo principal da página em cinza claro */
+    color: #212529; /* Cor do texto principal (quase preto) para legibilidade */
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: #fff; /* Container principal branco para contraste */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+    text-align: center;
+    color: #2c3e50; /* Títulos em um azul escuro, sóbrio */
+}
+
+/* Formulário */
+.form-container {
+    margin-bottom: 30px;
+    padding: 20px;
+    border: 1px solid #ced4da; /* Borda cinza clara */
+    border-radius: 8px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #adb5bd; /* Borda dos inputs um pouco mais escura */
+    border-radius: 4px;
+    box-sizing: border-box; 
+}
+
+/* Botões principais */
+button {
+    display: inline-block;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    background-color: #345678; /* Botão principal com um tom de azul acinzentado */
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #2a435c; /* Tom mais escuro para o hover */
+}
+
+.btn-cancelar {
+    background-color: #6c757d; /* Botão de cancelar em cinza */
+}
+
+.btn-cancelar:hover {
+    background-color: #5a6268;
+}
+
+/* Tabela */
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th, table td {
+    padding: 12px;
+    border: 1px solid #ced4da; /* Borda cinza clara */
+    text-align: left;
+}
+
+table th {
+    background-color: #2c3e50; /* Cabeçalho da tabela no mesmo azul escuro dos títulos */
+    color: #fff;
+    font-weight: bold;
+}
+
+table tr:nth-child(even) {
+    background-color: #f8f9fa; /* Zebrado da tabela bem sutil */
+}
+
+table tr:hover {
+    background-color: #dce4e9; /* Fundo do hover em um azul-acinzentado bem claro */
+}
+
+/* Botões de Ação na Tabela */
+.btn-acao {
+    padding: 5px 10px;
+    margin-right: 5px;
+    font-size: 14px;
+}
+
+.btn-editar {
+    background-color: #007bff; /* Azul padrão para edição */
+}
+.btn-editar:hover {
+    background-color: #0056b3;
+}
+
+.btn-deletar {
+    background-color: #dc3545; /* Vermelho padrão para perigo/deleção */
+}
+.btn-deletar:hover {
+    background-color: #c82333;
+}
